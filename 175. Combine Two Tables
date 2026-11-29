@@ -1,0 +1,10 @@
+-- LeetCode Problem 175: Combine Two Tables
+-- Difficulty: Easy
+-- Topic: LEFT JOIN
+
+
+
+select firstname, lastname, city, state
+from person
+left join address
+on person.personid = address.personid
